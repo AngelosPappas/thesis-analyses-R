@@ -6,7 +6,7 @@ library(here)
 #Load Dataset (semicolon-delimited CSV file)
 df_test_retest <- read_csv2(here("data", "BTPS_test_retest_data.csv"), show_col_types = FALSE)
 
-#Calculate total scores for Time 1 (btpsA_1-45) and Time 2 (btpsB_1-45)
+#Calculate total scores for Time 1 (btps1-45) and Time 2 (btpsb1-45)
 df_test_retest <- df_test_retest %>%
   mutate(#First-order scores (Time 1)
     SOP_t1  = rowSums(select(., btps1:btps5)),
