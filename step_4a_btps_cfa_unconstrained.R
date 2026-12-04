@@ -6,8 +6,8 @@ library(here)
 df_dataset_all <- read_csv2(here("data", "BTPS_all_data.csv"), show_col_types = FALSE)
 
 #Define CFA Model
-btps_model <- '
-  #First-order factors
+btps_model <- 
+'#First-order factors
   F1_1 =~ btps1 + btps2 + btps3 + btps4 + btps5      # SOP
   F1_2 =~ btps6 + btps7 + btps8 + btps9 + btps10     # SWC
   F2_1 =~ btps11 + btps12 + btps13 + btps14 + btps15 # COM
@@ -22,8 +22,7 @@ btps_model <- '
   #Second-order factors
   Sec_order_1 =~ F1_1 + F1_2                       # Rigid Perfectionism (use a*F1_1 + a*F1_2 in constrained model)
   Sec_order_2 =~ F2_1 + F2_2 + F2_3 + F2_4         # Self-Critical Perfectionism
-  Sec_order_3 =~ F3_1 + F3_2 + F3_3 + F3_4         # Narcissistic Perfectionism
-'
+  Sec_order_3 =~ F3_1 + F3_2 + F3_3 + F3_4         # Narcissistic Perfectionism'
 
 #Run CFA (WLSMV estimator for ordered categorical items)
 fit_btps <- cfa(model = btps_model, data = df_dataset_all, ordered = paste0("btps", 1:45), estimator = "WLSMV")
