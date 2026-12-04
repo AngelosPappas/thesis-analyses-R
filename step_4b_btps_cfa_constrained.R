@@ -2,12 +2,12 @@ library(tidyverse)
 library(lavaan)
 library(here)
 
-# Load Dataset (semicolon-delimited CSV file)
+#Load Dataset (semicolon-delimited CSV file)
 df_dataset_all <- read_csv2(here("data", "BTPS_all_data.csv"), show_col_types = FALSE)
 
 #Define Final Constrained CFA Model (equality constraint on Rigid Perfectionism loadings)
-btps_model_constrained <- '
-  #First-order factors
+btps_model_constrained <- 
+  '#First-order factors
   F1_1 =~ btps1 + btps2 + btps3 + btps4 + btps5      # SOP
   F1_2 =~ btps6 + btps7 + btps8 + btps9 + btps10     # SWC
   F2_1 =~ btps11 + btps12 + btps13 + btps14 + btps15 # COM
@@ -22,8 +22,7 @@ btps_model_constrained <- '
   #Second-order factors (equality constraint to achieve local identification)
   Sec_order_1 =~ a*F1_1 + a*F1_2                   # Rigid Perfectionism
   Sec_order_2 =~ F2_1 + F2_2 + F2_3 + F2_4         # Self-Critical Perfectionism
-  Sec_order_3 =~ F3_1 + F3_2 + F3_3 + F3_4         # Narcissistic Perfectionism
-'
+  Sec_order_3 =~ F3_1 + F3_2 + F3_3 + F3_4         # Narcissistic Perfectionism'
 
 #Run CFA (WLSMV estimator for ordered categorical items)
 fit_btps_constrained <- cfa(model = btps_model_constrained, data = df_dataset_all, ordered = paste0("btps", 1:45), estimator = "WLSMV")
