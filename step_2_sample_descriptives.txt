@@ -1,0 +1,18 @@
+indexing BTPS_all_data.csv [==============================================] 10.86MB/s, eta:  0s                                                                                               [1] "Age"
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  17.00   21.00   24.00   29.12   33.00   68.00 
+[1] 10.9709
+[1] "Gender"
+gender_labeled
+    Female       Male Non-binary 
+       250         53          1 
+gender_labeled
+    Female       Male Non-binary 
+      82.2       17.4        0.3 
+[1] "Occupation"
+job_labeled
+Employed Students    Other 
+     127      163       14 
+job_labeled
+Employed Students    Other 
+    41.8     53.6      4.6 

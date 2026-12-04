@@ -1,0 +1,18 @@
+indexing BTPS_validity_data1_scored.csv [==================================] 1.94GB/s, eta:  0s                                                                                               indexing BTPS_validity_data2_scored.csv [==================================] 2.05GB/s, eta:  0s                                                                                               [1] "Form A (N = 153)"
+                         Variable Mean   SD Cronbachs_Alpha
+1           TPQue5 - Extraversion 46.7  9.8            0.83
+2            TPQue5 - Neuroticism 46.3 10.6            0.86
+3 TPQue5 - Openness to Experience 55.5 10.3            0.84
+4          TPQue5 - Agreeableness 54.1  6.9            0.70
+5      TPQue5 - Conscientiousness 49.6  8.3            0.76
+[1] "Form B (N = 151)"
+                 Variable Mean   SD Cronbachs_Alpha
+1                    SWLS 19.7  6.4            0.85
+2 PANAS - Positive Affect 34.7  6.8            0.85
+3 PANAS - Negative Affect 27.8  7.9            0.87
+4        DASS-21 - Stress  9.7  5.1            0.86
+5       DASS-21 - Anxiety  6.1  5.8            0.90
+6    DASS-21 - Depression  7.0  5.4            0.87
+7         DASS-21 - Total 22.9 14.6            0.94
+8                     GPS 56.8 16.3            0.92
+9                   LOT-R 10.2  4.5            0.82
