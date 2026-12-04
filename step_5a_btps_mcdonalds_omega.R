@@ -4,7 +4,7 @@ library(here)
 
 #Internal Consistency Reliability with McDonald's Omega (N = 304)
 
-##Load Dataset (semicolon-delimited CSV files)
+#Load Dataset (semicolon-delimited CSV file)
 df_dataset_all <- read_csv2(here("data", "BTPS_all_data.csv"), show_col_types = FALSE)
 
 #First-Order Factors 
