@@ -1,4 +1,10 @@
-indexing BTPS_validity_data1_scored.csv [==================================] 2.15GB/s, eta:  0s                                                                                               indexing BTPS_validity_data2_scored.csv [==================================] 1.78GB/s, eta:  0s                                                                                               [1] "Second-Order Factors - Pearson r:"
+
+indexing BTPS_validity_data1_scored.csv [==================================] 2.15GB/s, eta:  0s
+                                                                                               
+
+indexing BTPS_validity_data2_scored.csv [==================================] 1.78GB/s, eta:  0s
+                                                                                               
+[1] "Second-Order Factors - Pearson r:"
                        Rig Selfcr   Narc
 Extraversion         0.048 -0.301  0.109
 Neuroticism          0.404  0.622  0.191
