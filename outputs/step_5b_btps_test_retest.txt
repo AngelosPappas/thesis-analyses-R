@@ -1,4 +1,7 @@
-indexing BTPS_test_retest_data.csv [=====================================] 696.71MB/s, eta:  0s                                                                                               [1] "Test-Retest Reliability - Second-Order Factors:"
+
+indexing BTPS_test_retest_data.csv [=====================================] 696.71MB/s, eta:  0s
+                                                                                               
+[1] "Test-Retest Reliability - Second-Order Factors:"
              Sec_Order_Factor    r      p_value
 1         Rigid Perfectionism 0.80 1.546980e-18
 2 Self-Critical Perfectionism 0.85 8.616004e-23
