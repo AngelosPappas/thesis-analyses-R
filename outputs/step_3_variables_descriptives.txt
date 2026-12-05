@@ -1,4 +1,10 @@
-indexing BTPS_validity_data1_scored.csv [==================================] 1.94GB/s, eta:  0s                                                                                               indexing BTPS_validity_data2_scored.csv [==================================] 2.05GB/s, eta:  0s                                                                                               [1] "Form A (N = 153)"
+
+indexing BTPS_validity_data1_scored.csv [==================================] 1.94GB/s, eta:  0s
+                                                                                               
+
+indexing BTPS_validity_data2_scored.csv [==================================] 2.05GB/s, eta:  0s
+                                                                                               
+[1] "Form A (N = 153)"
                          Variable Mean   SD Cronbachs_Alpha
 1           TPQue5 - Extraversion 46.7  9.8            0.83
 2            TPQue5 - Neuroticism 46.3 10.6            0.86
