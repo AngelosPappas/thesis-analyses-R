@@ -1,4 +1,7 @@
-indexing BTPS_all_data.csv [===============================================] 2.15GB/s, eta:  0s                                                                                               [1] "McDonald's Omega for First-Order Factors:"
+
+indexing BTPS_all_data.csv [===============================================] 2.15GB/s, eta:  0s
+                                                                                               
+[1] "McDonald's Omega for First-Order Factors:"
  SOP  SWC  COM  DAA   SC  SPP  OOP   HC  ENT GRAN 
 0.87 0.90 0.93 0.93 0.93 0.89 0.91 0.86 0.82 0.84 
 [1] "McDonald's Omega for Second-Order Factors:"
