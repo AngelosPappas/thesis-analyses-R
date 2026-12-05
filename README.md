@@ -27,7 +27,8 @@ The aim of this repository is to provide a transparent, well-documented, and rep
   - `step_6_btps_validity.R`: Convergent and discriminant validity analyses (Pearson correlations between BTPS first- and second-order factors and external criteria).
 - `outputs/`: Contains the formatted `.txt` output files generated automatically by the master script for steps 2 through 6.
 - `run_all_analyses.R`: Master script that executes all analysis scripts sequentially and saves their outputs to the `outputs/` directory.
-
+- `thesis-analyses-R.Rproj`: RStudio project file defining the root directory for reproducible relative paths via `here()`.
+- 
 ### How to Reproduce the Analyses
 1. Clone or download this repository and open the project directory in RStudio.
 2. Run `R scripts/step_1_install_packages.R` to ensure all required packages are installed.
