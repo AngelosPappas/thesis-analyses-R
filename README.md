@@ -7,8 +7,16 @@ This repository contains the R scripts, datasets, and statistical outputs conduc
 
 The project focuses on the linguistic and conceptual adaptation of the instrument, the examination of its hierarchical factor structure through second-order Confirmatory Factor Analysis (CFA), and the assessment of its psychometric properties (internal consistency, test-retest reliability, and convergent/discriminant validity), based on Smith et al. (2016).
 
+### Key Results Summary
+- **Second-Order CFA (Constrained WLSMV, N = 304):** χ²(933) = 2157, p < .001, χ²/df = 2.31, CFI = .944, TLI = .941, RMSEA = .066 (95% CI [.062, .069]), SRMR = .081
+- **Composite Reliability (McDonald's ω):** .82 - .93 across the 10 first-order facets; .92 - .94 across the 3 second-order factors (Rigid, Self-Critical, and Narcissistic Perfectionism)
+- **Test-Retest Stability (n = 79, 4 – 6 weeks):** r = .78 - .84 (p < .001) across the three higher-order dimensions
+
 ### Purpose
 The aim of this repository is to provide a transparent, well-documented, and reproducible R workflow for all statistical analyses reported in the thesis.
+
+### Data Anonymization and Ethics
+All datasets in `data/` are fully anonymized and contain no personally identifiable information or raw participant linkage codes. Data collection adhered to institutional ethical guidelines, and all participants provided informed consent prior to participation.
 
 ### Repository Structure
 - `data/`: Contains the semicolon-delimited CSV datasets used across the analyses:
