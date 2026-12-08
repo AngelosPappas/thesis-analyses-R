@@ -1,4 +1,8 @@
+#Step 1: Install required packages **if missing** 
+if(!requireNamespace("here", quietly = TRUE)) {source("R scripts/step_1_install_packages.R")}
+
 library(here)
+dir.create(here("outputs"), showWarnings = FALSE)
 
 #Run all thesis analysis scripts and save results to the outputs folder
 
