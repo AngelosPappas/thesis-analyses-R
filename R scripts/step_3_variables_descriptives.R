@@ -101,4 +101,4 @@ results_formB <- data.frame(Variable = c("SWLS", "PANAS - Positive Affect", "PAN
   Cronbachs_Alpha = c(a_swls, a_panas_po, a_panas_ne, a_dass_strs, a_dass_anx, a_dass_dprs, a_dass_tot, a_gps, a_lotr))
 
 print("Form B (N = 151)")
-print(results_formB)sych::alpha(df_dataset_val2[, c("lot_r1", "lot_r3", "lot_r4", "lot_r7", "lot_r9")])$total$raw_alpha, 2))
+print(results_formB)
